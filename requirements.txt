@@ -1,0 +1,17 @@
+Jupyter:
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+notebook
+ipykernel
+
+
+Optional (if you used these)
+xgboost
+lightgbm
+statsmodels
+plotly
